@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete your account – OffRoad Drives</title>
-<meta name="description" content="Delete your OffRoad Drives account: in the app, on this page with a code sent to your email, or by email.">
+<meta name="description" content="How to delete your OffRoad Drives account: in the app or by email.">
 <meta name="robots" content="noindex">
 <!-- The API this page calls; the Content-Security-Policy must allow it in connect-src -->
 <meta name="odr-api-origin" content="https://api.offroaddrives.com">
@@ -23,10 +23,10 @@
 <main id="main">
   <div class="wrap">
     <h1>Delete your account</h1>
-    <p class="lead">You can delete your OffRoad Drives account in the app, on this page, or by email.</p>
+    <p class="lead">You can delete your OffRoad Drives account in the app<span id="lead-web" hidden>, on this page</span> or by email.</p>
 
     <div class="card">
-      <p>In the app: <span class="path">Settings &gt; Account &gt; Delete account</span>.</p>
+      <p>In the app: <span class="path">Profile &gt; Settings &gt; Account &gt; Delete account</span>.</p>
     </div>
 
     <h2>What happens</h2>
@@ -38,35 +38,36 @@
 
     <h2>What is deleted</h2>
     <ul>
-      <li>Your profile, profile photo and your answers to the welcome questions</li>
-      <li>Your gear: vehicles, bikes and hiking profile</li>
-      <li>Your saved routes</li>
-      <li>Your trips, recorded tracks and their photos</li>
+      <li>Your profile, photo and quiz answers</li>
+      <li>My gear, with number plates</li>
+      <li>Saved routes</li>
+      <li>Trip history, recorded tracks and their photos</li>
       <li>Your reviews and ratings</li>
       <li>Your checklists</li>
-      <li>Your safety contacts and Watchdog trips</li>
-      <li>Your support chats</li>
-      <li>Your logins on every device</li>
+      <li>Safety contacts and watchdog history</li>
+      <li>Support chats</li>
+      <li>Logged in on every device: all are logged out</li>
     </ul>
 
     <h2>What stays</h2>
     <ul>
-      <li>Reports you sent from the road that help others stay on the route, without your name.</li>
+      <li>Reports that help others on a route stay on it, shown as from a deleted account, with cleaned photos only.</li>
       <li>The record of the terms and consents you accepted, without your details, for 7 years.</li>
     </ul>
+    <p>If you sign in with Google, your Google sign-in is disconnected.</p>
     <p>Deleting your account does not cancel a subscription in the App Store or Google Play. Cancel it there if you have one.</p>
 
     <section id="web-delete" class="delete-flow" aria-labelledby="web-delete-title" hidden>
       <h2 id="web-delete-title">Delete on this page</h2>
 
-      <form id="step-email" class="delete-step" method="post" novalidate>
+      <form id="step-email" class="delete-step" novalidate>
         <p>Enter the email address of your account. If an account uses it, we send it a 6-digit code.</p>
         <label for="email">Email address</label>
         <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required spellcheck="false">
         <p class="actions"><button type="submit" class="button secondary">Send code</button></p>
       </form>
 
-      <form id="step-code" class="delete-step" method="post" novalidate hidden>
+      <form id="step-code" class="delete-step" novalidate hidden>
         <p>If an account uses <strong id="sent-to"></strong>, we have sent it a 6-digit code. It works for 10 minutes. Check your spam folder too.</p>
         <label for="code">6-digit code</label>
         <input id="code" name="code" type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="12" required spellcheck="false">

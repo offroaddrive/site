@@ -1,6 +1,6 @@
 /*
  * Delete account page (delete-account.html). Without this script the page shows the app steps and the email way only.
- * With it, the "Delete on this page" form appears: an email code from the API, then the same deletion as in the app.
+ * With it, the "Delete on this page" form appears (and the lead text names it): an email code from the API, then the same deletion as in the app.
  * Two calls, JSON only, no cookies: POST /v1/account-deletion/code and POST /v1/account-deletion.
  * The API's address comes from <meta name="odr-api-origin">. Nothing is stored in the browser.
  */
@@ -187,6 +187,8 @@
     });
 
     section.hidden = false;
+    var leadWeb = document.getElementById('lead-web');
+    if (leadWeb) leadWeb.hidden = false;
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
