@@ -20,7 +20,7 @@ services:
     headers:
       - path: /*
         name: Content-Security-Policy
-        value: "default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+        value: "default-src 'self'; connect-src 'self' https://api.offroaddrives.com; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
       - path: /*
         name: X-Content-Type-Options
         value: nosniff

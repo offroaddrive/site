@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account – OffRoad Drives</title>
+<meta name="description" content="Delete your OffRoad Drives account: in the app, on this page with a code sent to your email, or by email.">
+<meta name="robots" content="noindex">
+<!-- The API this page calls; the Content-Security-Policy must allow it in connect-src -->
+<meta name="odr-api-origin" content="https://api.offroaddrives.com">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="delete-account.css">
+<link rel="icon" href="logo.png" type="image/png">
+<script src="delete-account.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="40" height="40">OffRoad Drives</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <h1>Delete your account</h1>
+    <p class="lead">You can delete your OffRoad Drives account in the app, on this page, or by email.</p>
+
+    <div class="card">
+      <p>In the app: <span class="path">Settings &gt; Account &gt; Delete account</span>.</p>
+    </div>
+
+    <h2>What happens</h2>
+    <ul>
+      <li>You are logged out on every device at once.</li>
+      <li>Changed your mind? Log in to the app again within 7 days and nothing is deleted.</li>
+      <li>After that, your account and your data are deleted within 30 days of your request.</li>
+    </ul>
+
+    <h2>What is deleted</h2>
+    <ul>
+      <li>Your profile, profile photo and your answers to the welcome questions</li>
+      <li>Your gear: vehicles, bikes and hiking profile</li>
+      <li>Your saved routes</li>
+      <li>Your trips, recorded tracks and their photos</li>
+      <li>Your reviews and ratings</li>
+      <li>Your checklists</li>
+      <li>Your safety contacts and Watchdog trips</li>
+      <li>Your support chats</li>
+      <li>Your logins on every device</li>
+    </ul>
+
+    <h2>What stays</h2>
+    <ul>
+      <li>Reports you sent from the road that help others stay on the route, without your name.</li>
+      <li>The record of the terms and consents you accepted, without your details, for 7 years.</li>
+    </ul>
+    <p>Deleting your account does not cancel a subscription in the App Store or Google Play. Cancel it there if you have one.</p>
+
+    <section id="web-delete" class="delete-flow" aria-labelledby="web-delete-title" hidden>
+      <h2 id="web-delete-title">Delete on this page</h2>
+
+      <form id="step-email" class="delete-step" method="post" novalidate>
+        <p>Enter the email address of your account. If an account uses it, we send it a 6-digit code.</p>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required spellcheck="false">
+        <p class="actions"><button type="submit" class="button secondary">Send code</button></p>
+      </form>
+
+      <form id="step-code" class="delete-step" method="post" novalidate hidden>
+        <p>If an account uses <strong id="sent-to"></strong>, we have sent it a 6-digit code. It works for 10 minutes. Check your spam folder too.</p>
+        <label for="code">6-digit code</label>
+        <input id="code" name="code" type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="12" required spellcheck="false">
+        <p class="hint">Your account is deleted as soon as you confirm. You can still log in to the app within 7 days to keep it.</p>
+        <p class="actions">
+          <button type="submit" class="button">Delete my account</button>
+          <button type="button" id="resend" class="link-button" disabled>Send a new code</button>
+          <button type="button" id="change-email" class="link-button">Use another email</button>
+        </p>
+      </form>
+
+      <div id="step-done" class="delete-step" tabindex="-1" hidden>
+        <p class="done-title">We received your request to delete your account.</p>
+        <p>You are logged out on every device. Changed your mind? Log in to the app again before <strong id="purge-date"></strong> and nothing is deleted.</p>
+        <p>After that, your account and your data are deleted within 30 days. We also sent you an email about it.</p>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <h2>Delete by email</h2>
+    <div class="card">
+      <p>Send an email to <a href="mailto:info@driverox.com?subject=Delete%20my%20OffRoad%20Drives%20account">info@driverox.com</a> from the email address of your account, and ask us to delete it. We delete it the same way and reply to confirm.</p>
+    </div>
+
+    <p>How we handle your data is explained in our <a href="privacy.html">Privacy Policy</a>. Questions: <a href="support.html">Support</a>.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="Site">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 DriveRox Technologies LLP</p>
+  </div>
+</footer>
+</body>
+</html>
